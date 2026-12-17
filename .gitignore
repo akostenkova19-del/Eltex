@@ -7,3 +7,11 @@
 **/unity.c
 **/unity.h
 **/unity_internals.h
+
+*.ko
+*.mod
+*.mod.c
+*.cmd
+*.symvers
+modules.order
+.tmp_versions/
